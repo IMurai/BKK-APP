@@ -9,7 +9,8 @@
         <item name="colorPrimaryContainer">@color/bkk_blue_light</item>
         <item name="colorOnPrimaryContainer">@color/bkk_blue</item>
         <item name="colorSecondary">@color/bkk_orange</item>
-        <item name="colorSecondaryContainer">@color/bkk_blue</item>
+        <item name="colorSecondaryContainer">@color/bkk_blue_light</item>
+        <item name="colorOnSecondaryContainer">@color/bkk_blue</item>
 
         <item name="android:statusBarColor">@color/white</item>
         <item name="android:windowLightStatusBar">true</item>

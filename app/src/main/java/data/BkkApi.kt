@@ -22,7 +22,8 @@ interface BkkApi { // daftar endpoint
         @Query("page") page: Int = 1, // nomor halaman
         @Query("per_page") perPage: Int = 10, // jumlah konten perhalaman
         @Query("q") q: String? = null,
-        @Query("type") type: String? = null
+        @Query("type") type: String? = null,
+        @Query("city") city: String? = null
     ): ListResponse<Lowongan> // menyimpan response ke object Lowongan
 
     @GET("jobs/{id}")
@@ -33,6 +34,7 @@ interface BkkApi { // daftar endpoint
         @Query("page") page: Int = 1,
         @Query("per_page") perPage: Int = 10,
         @Query("q") q: String? = null,
+        @Query("city") city: String? = null
     ): ListResponse<Perusahaan>
 
     @GET("companies/{id}")

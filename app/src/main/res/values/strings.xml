@@ -20,8 +20,10 @@
     <string name="detail_berita">Detail Berita</string>
     <string name="detail_perusahaan">Detail Perusahaan</string>
     <string name="bagikan">Bagikan</string>
+    <string name="cari">Cari</string>
     <string name="lowongan_dibuka">Lowongan yang dibuka</string>
     <string name="lamar_lewat_bkk">Lamar lewat bkk</string>
     <string name="link_gagal">Link gagal</string>
+    <string name="filter_tipe">Filter Tipe</string>
 
 </resources>

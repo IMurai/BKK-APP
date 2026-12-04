@@ -33,7 +33,7 @@ data class Lowongan(
     val company: PerusahaanMIni? = null,
     val type: String? = null,
     val location: String? = null,
-    val feild: String? =  null,
+    val field: String? =  null,
     @SerializedName("salary_text") val salaryText: String? = null,
     val deadline: String? = null,
     @SerializedName("is_open") val isOpen: Boolean? = null,
@@ -44,8 +44,8 @@ data class Lowongan(
     // hanya ada di detail
     @SerializedName("description_html") val descriptionHtml: String? = null,
     @SerializedName("description_text") val descriptionText: String? = null,
-    @SerializedName("requirement_html") val requirementHtml: String? = null,
-    @SerializedName("requirement_text") val requirementText: String? = null,
+    @SerializedName("requirements_html") val requirementsHtml: String? = null,
+    @SerializedName("requirements_text") val requirementsText: String? = null,
     @SerializedName("how_to_apply_html") val howToApplyHtml: String? = null,
     @SerializedName("how_to_apply_text") val howToApplyText: String? = null
 )
@@ -73,11 +73,13 @@ data class Perusahaan(
     val url: String? = null,
     val name: String? = null,
     @SerializedName("logo_url") val logoUrl: String? = null,
-    @SerializedName("city", alternate = ["jobs_count", "active_jobs_count"])
+    @SerializedName("city", alternate = ["kota", "location"])
+    val city: String? = null,
+    @SerializedName("open_jobs_count", alternate = ["jobs_count", "active_jobs_count"])
     val openJobsCount: Int = 0,
 
 //    hanya ada di detail
-    @SerializedName("decription_html") val descriptionHtml: String?=null,
-    @SerializedName("decription_text") val descriptionText: String?=null,
+    @SerializedName("description_html", alternate = ["decription_html"]) val descriptionHtml: String? = null,
+    @SerializedName("description_text", alternate = ["decription_text"]) val descriptionText: String? = null,
     val jobs: List<Lowongan>? = null
 )

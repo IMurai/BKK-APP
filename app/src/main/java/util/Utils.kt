@@ -41,7 +41,7 @@ fun String?.tanggalIndo(): String? {
         OffsetDateTime.parse(this).format(fmt)
     } catch (e: Exception) {
         try {
-            LocaleData.parse(this.take(10)).format(fmt)
+            LocalDate.parse(this.take(10)).format(fmt)
         } catch (e2: Exception) {
             this
         }
@@ -62,7 +62,7 @@ fun ImageView.loadImage(url: String?) {
 }
 
 // isi textVIew dengan teks, sembunyikan kalau kosong
-fun TextView.setTextOrHIde(value: String?){
+fun TextView.setTextOrHide(value: String?){
     if (value.isNullOrBlank()) {
         visibility = android.view.View.GONE
     } else {
